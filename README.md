@@ -1,6 +1,6 @@
 Heyy, I'm Ahmet 
 
-Electrical Engineering (future) transfer student in DFW. Hardware tinkerer who builds practical tools, run a self-hosted home server, and like figuring things out until they work, there is no giving up.
+Electrical Engineering (future) transfer student in DFW. Hardware tinkerer who builds practical tools, runs a self-hosted home server, and likes figuring things out until they work. There is no giving up.
 I believe that if there is a problem, there is no good "solution", just a trade-off, which is my time & effort
 
 **What I work with:**
