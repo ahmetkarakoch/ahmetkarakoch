@@ -9,7 +9,7 @@ I believe that if there is a problem, there is no good "solution", just a trade-
 - **Hardware:** Custom PC builds, teardowns of ANYTHING you can think of, OS recovery, and custom firmware
 
 **Featured Projects**
-- **Pocket Goggins** — AI-powered focus enforcer that monitors distracting apps across desktop and iOS, built in multiple versions for different setups
-- **Silly Goose** — Real-time Python pose-tracking tool powered by MediaPipe that detects custom body poses and expressions to trigger meme overlays on live video
+- **[Pocket Goggins](https://github.com/ahmetkarakoch/pocketgoggins)** — AI-powered focus enforcer that monitors distracting apps across desktop and iOS, built in multiple versions for different setups
+- **[Silly Goose](https://github.com/ahmetkarakoch/sillygoose)** — Real-time Python pose-tracking tool powered by MediaPipe that detects custom body poses and expressions to trigger meme overlays on live video
 
  **Connect:** [LinkedIn](https://linkedin.com/in/ahmetkarakoch)
