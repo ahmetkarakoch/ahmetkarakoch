@@ -1,7 +1,7 @@
 Heyy, I'm Ahmet 
 
 Electrical Engineering (future) transfer student in DFW. Hardware tinkerer who builds practical tools, runs a self-hosted home server, and likes figuring things out until they work. There is no giving up.
-I believe that if there is a problem, there is no good "solution", just a trade-off, which is my time & effort
+I believe that if there is a problem, there is no good "solution," just a trade-off, which is my time and effort.
 
 **What I work with:**
 - **AI & Automation:** Personal focus tools, real-time pose tracking in Python, and AI-assisted scripting
